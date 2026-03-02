@@ -1,0 +1,12 @@
+target/
+*.class
+*.jar
+*.war
+*.ear
+*.log
+.idea/
+*.iml
+.vscode/
+livraison_regressor.ser
+livraison_retards_dataset_converted.csv
+Introduction à l'IA.md
